@@ -131,6 +131,7 @@
 (prefab_sgtpeppersringo "[TBRB] Sgt. Ringo")
 (prefab_kiryu "[Yakuza] Kiryu Kazuma")
 (prefab_fn_arttheclown "[Terrifier] Art")
+(prefab_gh5_kurtcobain "[GH5] Kurt Cobain")
 
 ; Headassbtw
 (prefab_mw2009_ghost "[MW2] Ghost")
@@ -201,6 +202,8 @@
 (prefab_wf_excalibur "[Warframe] Excalibur")
 
 ; RobcastXM
+(prefab_hazbin_charlie "[Hazbin Hotel] Charlie")
+(prefab_hazbin_vaggie "[Hazbin Hotel] Vaggie")
 (prefab_tadc_kinger "[TADC] Kinger")
 (prefab_tadc_mannequin "[TADC] Mannequin")
 (prefab_tadc_orbsman "[TADC] Orbsman")
@@ -215,6 +218,7 @@
 (prefab_fn_andyfangerson "[FN] Andy Fangerson")
 (prefab_fn_axo "[FN] Axo")
 (prefab_fn_beetlejuice "[FN] Beetlejuice")
+(prefab_fn_death "[FN] Death")
 (prefab_fn_dire "[FN] Dire")
 (prefab_fn_elchapulincolorado "[FN] Chapulín Colorado")
 (prefab_fn_fabiosparklemane "[FN] Fabio Sparklemane")
@@ -250,6 +254,9 @@
 (prefab_tadc_gummigoo "[TADC] Gummigoo")
 
 ; SpiritKurumi
+(prefab_fn_kimk "[FN] Kim Kardashian")
+(prefab_kawaiihope "[FN] Kitty Hope")
+(prefab_aha "[HSR] Aha")
 (prefab_ow_mercy "[Overwatch] Mercy")
 (prefab_ow_dva "[Overwatch] D.Va")
 (prefab_fn_guts "[Berserk] Guts")
@@ -316,3 +323,4 @@
 (prefab_isaac "[Dead Space] Isaac")
 (prefab_rean_tocs3_travel "[TOCS3] Rean Schwarzer")
 (prefab_sonar "[Dispatch] Sonar")
+(prefab_tostadora "[OC] Ethan")
