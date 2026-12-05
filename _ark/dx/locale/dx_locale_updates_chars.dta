@@ -255,7 +255,8 @@
 (prefab_tadc_gummigoo "[TADC] Gummigoo")
 
 ; SpiritKurumi
-(prefab_fn_madison "[FN] Madison Croft")
+(prefab_fn_olivia "[FF] Olivia Rodrigo")
+(prefab_fn_madison "[FF] Madison Croft")
 (prefab_fn_kimk "[FN] Kim Kardashian")
 (prefab_kawaiihope "[FN] Kitty Hope")
 (prefab_aha "[HSR] Aha")
@@ -289,8 +290,8 @@
 (prefab_franklin "[GTA:V] Franklin Clinton")
 (prefab_michael "[GTA:V] Michael de Santa")
 (prefab_trevor "[GTA:V] Trevor Philips")
-(prefab_ironmouse "[Ironmouse] Ironmouse")
-(prefab_sleepymouse "[Ironmouse] Decora Mouse")
+(prefab_fn_ironmouse "[Ironmouse] Ironmouse")
+(prefab_fn_sleepymouse "[Ironmouse] Decora Mouse")
 (prefab_ani_gojo "[JJK] Satoru Gojo")
 (prefab_ado "[JPOP] Ado")
 (prefab_fn_jinu "[KPDH] Jinu")
